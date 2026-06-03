@@ -41,3 +41,23 @@ iframe {
     margin-bottom: 15px;
   }
 }
+.api-card {
+  background: #1c2433;
+  border-radius: 20px;
+  border: 1px solid #334155;
+}
+
+.api-box {
+  background: #263244;
+  border: 1px solid #475569;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+#apiResultado {
+  background: #111827;
+  color: #dbeafe;
+  min-height: 150px;
+  white-space: pre-wrap;
+}
