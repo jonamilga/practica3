@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.card-hydrosyn {
+  height: 100%;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card-hydrosyn:hover {
+  transform: scale(1.03);
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+iframe {
+  border: none;
+}
+
+/* Responsive extra */
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 40px 10px;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+}
