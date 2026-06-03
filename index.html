@@ -370,11 +370,44 @@ Plantel Río Santiago, Tonalá, Jalisco.
 </p>
   </div>
 </section>
+<!-- API REST -->
+<section id="api" class="py-5 bg-dark text-white">
+  <div class="container">
+    <div class="card api-card p-4">
+      <h2 class="fw-bold">API REST Hydrosyn</h2>
 
+      <p class="lead">
+        La página consume datos desde CodeIgniter mediante endpoints REST:
+        productos, consumo, promociones y reportes.
+      </p>
+
+      <div class="api-box">
+        ✅ <strong>GET:</strong> localhost:8080/productos y localhost:8080/consumo
+      </div>
+
+      <div class="api-box">
+        ✅ <strong>POST:</strong> /productos y /consumo para registrar información.
+      </div>
+
+      <div class="api-box">
+        ✅ <strong>Responsive:</strong> probado desde DevTools en vista celular
+        para demostrar adaptación de pantalla.
+      </div>
+
+      <button class="btn btn-outline-info mt-3" onclick="probarAPI()">
+        Probar conexión con API
+      </button>
+
+      <pre id="apiResultado" class="mt-4 p-3 rounded">
+Presiona el botón para probar la conexión con la API REST.
+      </pre>
+    </div>
+  </div>
+</section>
 <!-- FOOTER -->
 <footer class="bg-dark text-white text-center py-4">
   <p class="mb-0">
-    © 2026 Hydrosyn Technologies
+    ©️ 2026 Hydrosyn Technologies
   </p>
 </footer>
 
