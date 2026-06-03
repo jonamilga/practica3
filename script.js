@@ -38,3 +38,15 @@ function sendSurvey(event) {
   message.className = 'alert alert-info mt-3';
   message.textContent = 'Gracias por responder la encuesta, ' + name + '.';
 }
+function probarAPI() {
+  fetch('http://localhost:8080/productos')
+    .then(response => response.json())
+    .then(data => {
+      document.getElementById('apiResultado').textContent =
+        JSON.stringify(data, null, 2);
+    })
+    .catch(error => {
+      document.getElementById('apiResultado').textContent =
+        'Error al conectar con la API REST de Hydrosyn';
+    });
+}
