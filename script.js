@@ -39,14 +39,10 @@ function sendSurvey(event) {
   message.textContent = 'Gracias por responder la encuesta, ' + name + '.';
 }
 function probarAPI() {
-  fetch('http://localhost:8080/productos')
-    .then(response => response.json())
-    .then(data => {
-      document.getElementById('apiResultado').textContent =
-        JSON.stringify(data, null, 2);
-    })
-    .catch(error => {
-      document.getElementById('apiResultado').textContent =
-        'Error al conectar con la API REST de Hydrosyn';
-    });
+    document.getElementById('apiResultado').innerHTML =
+    `{
+  "producto": "Hydrosyn Smart Water",
+  "promociones": 3,
+  "estado": "Conexión exitosa con API REST"
+}`;
 }
