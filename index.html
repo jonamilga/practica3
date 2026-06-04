@@ -59,13 +59,10 @@
     <h2 class="text-center text-primary mb-4">
       Nuestra Empresa
     </h2>
-     <p class="text-center mb-5">
-Hydrosyn Technologies es una empresa mexicana enfocada en el desarrollo
-de soluciones tecnológicas para el monitoreo inteligente del consumo de agua.
-Nuestro principal producto es Hydrosyn Smart Water, un sistema IoT que ayuda
-a hogares y organizaciones a controlar su consumo, detectar fugas y fomentar
-el ahorro de agua mediante información en tiempo real.
-</p>
+
+    <p class="text-center mb-5">
+      Hydrosyn nace con el propósito de ayudar a las familias
+      a cuidar el agua mediante tecnología accesible.
     </p>
 
     <div class="row g-4">
@@ -111,39 +108,6 @@ el ahorro de agua mediante información en tiempo real.
     <h2 class="text-center text-primary mb-4">
       Producto Estelar
     </h2>
-    <hr class="my-5">
-
-<h2 class="text-center text-primary mb-4">
-Catálogo de Productos y Servicios
-</h2>
-
-<div class="row g-4">
-
-<div class="col-md-4">
-<div class="card card-hydrosyn p-3">
-<h4>Hydrosyn Básico</h4>
-<p>Monitoreo de una línea de agua.</p>
-<p><strong>$1,799 MXN</strong></p>
-</div>
-</div>
-
-<div class="col-md-4">
-<div class="card card-hydrosyn p-3">
-<h4>Hydrosyn Familiar</h4>
-<p>Monitoreo de múltiples puntos de consumo.</p>
-<p><strong>$2,999 MXN</strong></p>
-</div>
-</div>
-
-<div class="col-md-4">
-<div class="card card-hydrosyn p-3">
-<h4>Instalación Profesional</h4>
-<p>Configuración y puesta en marcha del sistema.</p>
-<p><strong>$899 MXN</strong></p>
-</div>
-</div>
-
-</div>
 
     <div class="row align-items-center g-4">
 
@@ -184,31 +148,6 @@ Catálogo de Productos y Servicios
     <h2 class="text-center text-primary mb-4">
       Promociones
     </h2>
-    <div class="mt-5">
-
-<h3 class="text-center text-primary mb-3">
-Comercial Hydrosyn
-</h3>
-
-<div class="card p-4">
-
-<p>
-💧 ¿Sabías que una fuga pequeña puede desperdiciar cientos de litros
-de agua al mes?
-</p>
-
-<p>
-Con Hydrosyn Smart Water monitorea tu consumo en tiempo real,
-detecta fugas y ahorra dinero mientras cuidas el medio ambiente.
-</p>
-
-<p class="fw-bold text-primary">
-Hydrosyn: Tecnología para cada gota.
-</p>
-
-</div>
-
-</div>
 
     <div class="row g-4">
 
@@ -251,6 +190,42 @@ Hydrosyn: Tecnología para cada gota.
       <h4>Carrito</h4>
       <p id="cartText">Aún no hay productos</p>
     </div>
+
+    <hr class="my-5">
+    <div class="card card-hydrosyn p-4 mt-5">
+
+    <h2 class="text-primary mb-4">
+        API REST Hydrosyn
+    </h2>
+
+    <p>
+        La página consume datos desde CodeIgniter mediante endpoints REST:
+        productos, consumo, promociones y reportes.
+    </p>
+
+    <div class="api-box">
+        ✅ <strong>GET:</strong> /productos y /consumo
+    </div>
+
+    <div class="api-box">
+        ✅ <strong>POST:</strong> /productos y /consumo
+    </div>
+
+    <div class="api-box">
+        ✅ <strong>Responsive:</strong> probado desde vista celular para demostrar adaptación de pantalla.
+    </div>
+
+    <button class="btn btn-primary mt-4" onclick="probarAPI()">
+        Probar conexión con API
+    </button>
+
+    <div id="apiResultado" class="api-box mt-4">
+        Presiona el botón para probar la conexión con la API REST.
+    </div>
+
+</div>
+
+
 
   </div>
 </section>
@@ -321,19 +296,12 @@ Hydrosyn: Tecnología para cada gota.
             placeholder="Nombre"
             required>
 
-         <select class="form-control mb-3" required>
-<option value="">Nivel de satisfacción</option>
-<option>Excelente</option>
-<option>Bueno</option>
-<option>Regular</option>
-<option>Malo</option>
-</select>
-
-<select class="form-control mb-3" required>
-<option value="">¿Recomendarías Hydrosyn?</option>
-<option>Sí</option>
-<option>No</option>
-</select>
+          <select class="form-control mb-3" required>
+            <option>¿Qué tan útil?</option>
+            <option>Muy útil</option>
+            <option>Útil</option>
+            <option>Poco útil</option>
+          </select>
 
           <textarea class="form-control mb-3"
             placeholder="Comentarios"></textarea>
@@ -360,54 +328,76 @@ Hydrosyn: Tecnología para cada gota.
     </h2>
 
     <iframe
-class="w-100 rounded"
-height="350"
-src="https://maps.google.com/maps?q=CETI%20Rio%20Santiago&t=&z=15&ie=UTF8&iwloc=&output=embed">
-</iframe>
-<p class="text-center mt-3">
-Centro de Enseñanza Técnica Industrial
-Plantel Río Santiago, Tonalá, Jalisco.
-</p>
+      class="w-100 rounded"
+      height="350"
+      src="https://www.google.com/maps?q=Guadalajara,Jalisco,Mexico&output=embed">
+    </iframe>
+
   </div>
 </section>
-<!-- API REST -->
-<section id="api" class="py-5 bg-dark text-white">
+<!-- EMPRESAS ALIADAS -->
+<section id="aliados" class="py-5">
   <div class="container">
-    <div class="card api-card p-4">
-      <h2 class="fw-bold">API REST Hydrosyn</h2>
 
-      <p class="lead">
-        La página consume datos desde CodeIgniter mediante endpoints REST:
-        productos, consumo, promociones y reportes.
-      </p>
+    <h2 class="text-center text-primary mb-4">
+      Empresas Asociadas 
+    </h2>
 
-      <div class="api-box">
-        ✅ <strong>GET:</strong> localhost:8080/productos y localhost:8080/consumo
+    <div class="row g-4">
+
+      <!-- EMPRESA 1 -->
+      <div class="col-md-4">
+        <div class="card card-hydrosyn text-center p-3">
+          <img src="empresa1.jpg" class="img-fluid rounded mb-3" alt="Empresa 1">
+
+          <h4>gasflowguard</h4>
+
+          <a href="https://gasflowguard.great-site.net/?i=1"
+             target="_blank"
+             class="btn btn-primary">
+             Visitar Sitio
+          </a>
+        </div>
       </div>
 
-      <div class="api-box">
-        ✅ <strong>POST:</strong> /productos y /consumo para registrar información.
+      <!-- EMPRESA 2 -->
+      <div class="col-md-4">
+        <div class="card card-hydrosyn text-center p-3">
+          <img src="empresa2.jpg" class="img-fluid rounded mb-3" alt="Empresa 2">
+
+          <h4>neoo</h4>
+
+          <a href="https://neoo-three.vercel.app"
+             target="_blank"
+             class="btn btn-primary">
+             Visitar Sitio
+          </a>
+        </div>
       </div>
 
-      <div class="api-box">
-        ✅ <strong>Responsive:</strong> probado desde DevTools en vista celular
-        para demostrar adaptación de pantalla.
+      <!-- EMPRESA 3 -->
+      <div class="col-md-4">
+        <div class="card card-hydrosyn text-center p-3">
+          <img src="empresa3.jpg" class="img-fluid rounded mb-3" alt="Empresa 3">
+
+          <h4>nuvia</h4>
+
+          <a href="https://nuvia-81cf4.web.app/"
+             target="_blank"
+             class="btn btn-primary">
+             Visitar Sitio
+          </a>
+        </div>
       </div>
 
-      <button class="btn btn-outline-info mt-3" onclick="probarAPI()">
-        Probar conexión con API
-      </button>
-
-      <pre id="apiResultado" class="mt-4 p-3 rounded">
-Presiona el botón para probar la conexión con la API REST.
-      </pre>
     </div>
+
   </div>
 </section>
 <!-- FOOTER -->
 <footer class="bg-dark text-white text-center py-4">
   <p class="mb-0">
-    ©️ 2026 Hydrosyn Technologies
+    © 2026 Hydrosyn Technologies
   </p>
 </footer>
 
